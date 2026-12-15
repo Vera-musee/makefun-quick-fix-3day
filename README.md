@@ -5,7 +5,3 @@
 # Quick Fix, Three Days Later
 
 Status: all systems normal, just rewriting half the codebase because of one typo.
-
-Run: `OUTPUT_DIR=/tmp/out python3 main.py`
-
-81 characters · sha256 `0ce65d172096b121b8078a1440e3dcef75a8a9ace551032e8aada8986718e248`
